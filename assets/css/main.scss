@@ -107,3 +107,65 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* Keep the original template's profile proportions at both breakpoints. */
+@include breakpoint($large) {
+    .sidebar {
+        width: 180px;
+        margin-right: 0;
+    }
+
+    .page {
+        width: calc(100% - 230px);
+        padding-left: 0;
+    }
+}
+
+.author__avatar {
+    flex: 0 0 75px;
+
+    img.author__photo {
+        display: block;
+        width: 75px;
+        height: 75px;
+        object-fit: cover;
+        box-sizing: border-box;
+    }
+
+    @include breakpoint($large) {
+        width: 160px;
+        max-width: 100%;
+
+        img.author__photo {
+            width: 160px;
+            max-width: 100%;
+            height: auto;
+            aspect-ratio: 1;
+        }
+    }
+}
+
+.publication-list .publication-entry {
+    margin-bottom: 1.5em;
+
+    p { margin-bottom: .3em; }
+    .publication-title { font-weight: 600; }
+    .publication-meta { margin-top: .2em; }
+    .publication-summary { color: $gray; font-size: .93em; }
+}
+
+@include breakpoint(max-width ($large - 1px)) {
+    .profile_box { flex-wrap: wrap; }
+    .author__content { flex: 1; min-width: 0; }
+    .author__urls-wrapper {
+        flex: 0 0 calc(100% - 85px);
+        margin-left: 85px;
+    }
+    .author__urls_sm {
+        padding: .35em 0 0;
+        font-size: 1.25em;
+
+        a { display: inline-block; margin-right: .4em; }
+        .author__email-short { font-size: .75em; }
+    }
+}

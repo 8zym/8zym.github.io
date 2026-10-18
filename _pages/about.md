@@ -1,42 +1,53 @@
 ---
+layout: default
 permalink: /
 title: ""
-excerpt: ""
+description: "First-year Ph.D. student at The University of Hong Kong, advised by Tao Yu in the Executable Language Grounding (XLANG) Lab. Robot-use agents and vision-language-action models for real-world robot learning."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<span class="anchor" id="about-me"></span>
 
-<span class='anchor' id='about-me'></span>
+I am a first-year Ph.D. student at [The University of Hong Kong](https://www.hku.hk/), advised by [Prof. Tao Yu](https://taoyds.github.io/) in the [Executable Language Grounding (XLANG) Lab](https://xlang.ai/), part of the [HKU NLP Group](https://hkunlp.github.io/).
 
-I am an undergraduate student at Shanghai Jiao Tong University. I am currently a research assistant student in XLANG Lab (the University of Hong Kong), advised by Prof. Tao Yu. Previously, I was fortunate to work with Prof. Lu Chen and Prof. Kai Yu in Lab X-LANCE (SJTU).
+My research focuses on **robot-use agents** that control robots to accomplish tasks in the real world. I also work on **vision-language-action (VLA) models for robot learning**, including developing model frameworks and data scaling strategies to ground language in physical actions.
 
-My current research interests mainly focus on Vision-Language-Action (VLA) models for robotic learning, including developing model frameworks and designing data scaling strategies to grounding language in physical actions. Also, My research interests lie in the fields of NLP, with a particular focus on long-context models and interpretability.
+Previously, I studied computer science at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) and worked with Prof. Lu Chen and Prof. Kai Yu in the X-LANCE Lab.
 
+<span class="anchor" id="news"></span>
 
 # 🔥 News
-- *2025.08*: &nbsp;🎉🎉 When Long Helps Short: How Context Length in Supervised Fine-tuning Affects Behavior of Large Language Models is accepted by EMNLP 2025 Main Conference.
 
-# 📝 Publications 
+- *2026.09*: 🎉 [FineVLA](https://finevla.xlang.ai/) is accepted at [NeurIPS 2026](https://neurips.cc/Downloads/2026)!
+- *2026.05*: [Qwen-VLA](https://arxiv.org/abs/2605.30280) and [FineVLA](https://finevla.xlang.ai/) are now on arXiv, exploring generalist robot policies and fine-grained instruction following.
+- *2025.08*: 🎉 [When Long Helps Short](https://aclanthology.org/2025.emnlp-main.522/) is accepted at **EMNLP 2025** (Main Conference).
 
-***Equal Contribution**
+<span class="anchor" id="publications"></span>
 
-- [When Long Helps Short: How Context Length in Supervised Fine-tuning Affects Behavior of Large Language Models](https://openreview.net/pdf?id=oizASIbuB5), **Yingming Zheng**\*, Hanqi Li\*, Kai Yu, Lu Chen **EMNLP 2025**
-- [CRAVE: A Conflicting Reasoning Approach for Explainable Claim Verification Using LLMs](https://arxiv.org/pdf/2504.14905), **Yingming Zheng**, Xiaoliang Liu, Peng Wu, Li Pan
+# 📝 Publications
 
+\* Equal contribution
+
+<ul class="publication-list">
+{% for paper in site.data.publications %}
+  {% include publication.html paper=paper %}
+{% endfor %}
+</ul>
+
+<span class="anchor" id="honors"></span>
 
 # 🎖 Honors and Awards
-- *2024.10* The Tung Scholarship
-- *2023.10* **National Scholarship**
-- *2023.10* The First Prize Scholarship of Shanghai Jiao Tong Univeristy (The top one of each major)
 
-# 📖 Educations
-- 2022.09 - Now, B.S. Shanghai Jiao Tong University, School of Computer Science.
+- *2024.10*: The Tung Scholarship
+- *2023.10*: National Scholarship
+- *2023.10*: First Prize Scholarship, Shanghai Jiao Tong University (top student in the major)
+
+<span class="anchor" id="education"></span>
+
+# 📖 Education
+
+- **The University of Hong Kong** — First-year Ph.D. student, XLANG Lab. Advisor: [Prof. Tao Yu](https://taoyds.github.io/).
+- **Shanghai Jiao Tong University** — Undergraduate studies in Computer Science, from September 2022. Research with Prof. Lu Chen and Prof. Kai Yu, X-LANCE Lab.

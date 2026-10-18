@@ -1,0 +1,70 @@
+# Checked against author/project pages and primary publication records on 2026-10-18.
+# Preserve published author order. Entries appear in the order below.
+- id: finevla
+  title: "FineVLA: Fine-Grained Instruction Alignment for Steerable Vision-Language-Action Policies"
+  year: 2026
+  venue: "NeurIPS 2026"
+  topic: "Robot learning"
+  paper_url: "https://arxiv.org/abs/2605.27284"
+  authors: [Xintong Hu, Xuhong Huang, Jinyu Zhang, Yutong Yao, Yuchong Sun, Qiuyue Wang, Mingsheng Li, Sicheng Xie, Yitao Liu, Junhao Chen, Yixuan Chen, Yingming Zheng, Shuai Bai, Tao Yu]
+  equal_authors: [Xintong Hu, Xuhong Huang]
+  summary: "Fine-grained, action-aligned supervision for robot policies that follow instructions about how to act, with a human-verified dataset, a video-understanding benchmark, and a scalable annotation pipeline."
+  links:
+    - {label: Paper, url: "https://arxiv.org/abs/2605.27284"}
+    - {label: Project, url: "https://finevla.xlang.ai/"}
+    - {label: Code, url: "https://github.com/xlang-ai/FineVLA"}
+  sources:
+    - "https://finevla.xlang.ai/"
+    - "https://arxiv.org/abs/2605.27284"
+    - "https://neurips.cc/Downloads/2026"
+    - "https://ericsxt.github.io/"
+
+- id: qwen-vla
+  title: "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments"
+  year: 2026
+  venue: "Technical report · arXiv 2026"
+  topic: "Robot learning"
+  paper_url: "https://arxiv.org/abs/2605.30280"
+  authors: [Qiuyue Wang, Mingsheng Li, Jian Guan, Jinhui Ye, Sicheng Xie, Yitao Liu, Junhao Chen, Zhixuan Liang, Jie Zhang, Xintong Hu, Xuhong Huang, Pei Lin, Junyang Lin, Dayiheng Liu, Shuai Bai, Jingren Zhou, Jiazhao Zhang, Haoqi Yuan, Gengze Zhou, Hang Yin, Ye Wang, Yiyang Huang, Zixing Lei, Wujian Peng, Delin Chen, Yingming Zheng, Jingyang Fan, Xianwei Zhuang, Xin Zhou, Haoyang Li, Anzhe Chen, Tong Zhang, Xuejing Liu, Yuchong Sun, Ruizhe Chen, Zhaohai Li, Chenxu Lü, Zhibo Yang, Tao Yu, Xionghui Chen]
+  summary: "A generalist VLA model that brings manipulation, navigation, and trajectory prediction into one framework, learning from heterogeneous embodied data across robot platforms."
+  links:
+    - {label: Paper, url: "https://arxiv.org/abs/2605.30280"}
+    - {label: Repository, url: "https://github.com/QwenLM/Qwen-VLA"}
+    - {label: Blog, url: "https://qwen.ai/blog?id=qwenvla"}
+  sources:
+    - "https://arxiv.org/abs/2605.30280"
+    - "https://github.com/QwenLM/Qwen-VLA"
+
+- id: when-long-helps-short
+  title: "When Long Helps Short: How Context Length in Supervised Fine-tuning Affects Behavior of Large Language Models"
+  year: 2025
+  venue: "EMNLP 2025 · Main Conference"
+  topic: "Language models"
+  paper_url: "https://aclanthology.org/2025.emnlp-main.522/"
+  authors: [Yingming Zheng, Hanqi Li, Kai Yu, Lu Chen]
+  equal_authors: [Yingming Zheng, Hanqi Li]
+  summary: "Why can long-context fine-tuning help short-context tasks? An analysis of attention, feed-forward networks, and contextual versus parametric knowledge, with guidance for hybrid training."
+  links:
+    - {label: Paper, url: "https://aclanthology.org/2025.emnlp-main.522/"}
+    - {label: PDF, url: "https://aclanthology.org/2025.emnlp-main.522.pdf"}
+    - {label: arXiv, url: "https://arxiv.org/abs/2509.18762"}
+  sources:
+    - "https://aclanthology.org/2025.emnlp-main.522/"
+    - "https://aclanthology.org/2025.emnlp-main.522.pdf"
+
+- id: crave
+  title: "CRAVE: A Conflicting Reasoning Approach for Explainable Claim Verification Using LLMs"
+  year: 2025
+  venue: "IJCNN 2025"
+  topic: "Language models"
+  paper_url: "https://arxiv.org/abs/2504.14905"
+  authors: [Yingming Zheng, Xiaoliang Liu, Peng Wu, Li Pan]
+  summary: "Explainable claim verification through evidence retrieval, reasoning from conflicting perspectives, and a small language model that judges the resulting rationales."
+  links:
+    - {label: Paper, url: "https://arxiv.org/abs/2504.14905"}
+    - {label: Code, url: "https://github.com/8zym/CRAVE"}
+    - {label: Proceedings, url: "https://doi.org/10.1109/IJCNN64981.2025.11227412"}
+  sources:
+    - "https://arxiv.org/abs/2504.14905"
+    - "https://github.com/8zym/CRAVE"
+    - "https://dblp.org/rec/conf/ijcnn/ZhengLWP25"

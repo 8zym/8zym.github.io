@@ -7,9 +7,12 @@
 
 # Site Settings
 title                    : "Yingming Zheng"
-description              : "Undergraduate Student Major in NLP and VLA"
-repository               : "8zym/acad-homepage.github.io"
-google_scholar_stats_use_cdn : true
+description              : "Yingming Zheng is a first-year Ph.D. student at The University of Hong Kong, advised by Tao Yu in the Executable Language Grounding (XLANG) Lab. Research in robot-use agents and vision-language-action models for real-world robot learning."
+url                      : "https://8zym.github.io"
+baseurl                  : ""
+repository               : "8zym/8zym.github.io"
+google_scholar_stats_use_cdn : false
+last_updated             : "October 2026"
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -22,13 +25,28 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Yingming Zheng"
+  # Original photograph restored from the existing homepage.
   avatar           : "images/4f3df7c59870f4b8c1c17def149af380.jpg"
-  bio              : "Shanghai Jiao Tong University"
-  location         : "Shanghai, China"
+  bio              : "The University of Hong Kong"
+  position         : "First-year Ph.D. student · XLANG Lab"
+  affiliation      : "The University of Hong Kong"
+  lab              : "Executable Language Grounding (XLANG) Lab"
+  lab_url          : "https://xlang.ai/"
+  advisor          : "Tao Yu"
+  advisor_url      : "https://taoyds.github.io/"
+  location         : "Hong Kong"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "zhengyingming@sjtu.edu.cn"
+  # Link to an author-name search until a verified Scholar profile ID is available.
+  googlescholar    : 'https://scholar.google.com/scholar?q=%22Yingming+Zheng%22'
+  email            : "zhengyingming@connect.hku.hk"
+  emails:
+    - label: "HKU"
+      address: "zhengyingming@connect.hku.hk"
+    - label: "Gmail"
+      address: "zhengyingming70@gmail.com"
+    - label: "SJTU"
+      address: "zhengyingming@sjtu.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -44,8 +62,8 @@ author:
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         : # e.g., "linkedin username"
-  dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
+  dblp             : "https://dblp.org/pid/405/5953.html"
+  orcid            :
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username

@@ -1,0 +1,11 @@
+{% assign paper = include.paper %}
+<li class="publication-entry" id="{{ paper.id }}">
+  <p class="publication-title"><a href="{{ paper.paper_url }}">{{ paper.title | escape }}</a></p>
+  {% if paper.authors.size > 8 %}
+  <p class="publication-authors">{% assign separator = "" %}{% assign omitting = false %}{% for name in paper.authors %}{% if forloop.index <= 3 or name == site.author.name or forloop.rindex <= 2 %}{{ separator }}{% if name == site.author.name %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% if paper.equal_authors contains name %}<sup>*</sup>{% endif %}{% assign separator = ", " %}{% assign omitting = false %}{% elsif omitting == false %}{{ separator }}…{% assign separator = ", " %}{% assign omitting = true %}{% endif %}{% endfor %}</p>
+  {% else %}
+  <p class="publication-authors">{% for name in paper.authors %}{% if name == site.author.name %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% if paper.equal_authors contains name %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+  {% endif %}
+  <p class="publication-meta"><strong>{{ paper.venue | escape }}</strong> &nbsp;·&nbsp; {% for link in paper.links %}<a href="{{ link.url }}">[{{ link.label | escape }}]</a>{% unless forloop.last %} &nbsp; {% endunless %}{% endfor %}</p>
+  <p class="publication-summary">{{ paper.summary | escape }}</p>
+</li>

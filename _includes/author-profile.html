@@ -5,7 +5,7 @@
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
   <div class="author__avatar">
-    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
+    <img src="{{ author.avatar }}" class="author__photo" alt="{{ author.name }}" width="160" height="160" decoding="async">
   </div>
 
   <div class="author__content">
@@ -16,8 +16,8 @@
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
-      {% if site.description %}
-        <li><div style="white-space: normal; margin-bottom: 1em;">{{ site.description }}</div></li>
+      {% if author.position or site.description %}
+        <li><div style="white-space: normal; margin-bottom: 1em;">{{ author.position | default: site.description }}</div></li>
       {% endif %}
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
@@ -28,7 +28,11 @@
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> Website</a></li>
       {% endif %}
-      {% if author.email %}
+      {% if author.emails %}
+        {% for contact in author.emails %}
+        <li><a href="mailto:{{ contact.address }}" title="{{ contact.address }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> {{ contact.label }} Email</a></li>
+        {% endfor %}
+      {% elsif author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% endif %}
       {% if author.keybase %}
@@ -123,8 +127,12 @@
       {% if author.uri %}
         <a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i></a>
       {% endif %}
-      {% if author.email %}
-        <a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
+      {% if author.emails %}
+        {% for contact in author.emails %}
+        <a class="author__email-short" href="mailto:{{ contact.address }}" aria-label="{{ contact.label }} Email: {{ contact.address }}" title="{{ contact.address }}">{{ contact.label }}</a>
+        {% endfor %}
+      {% elsif author.email %}
+        <a href="mailto:{{ author.email }}" aria-label="Email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.keybase %}
         <a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i></a>
