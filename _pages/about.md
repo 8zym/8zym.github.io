@@ -21,6 +21,7 @@ Previously, I studied computer science at [Shanghai Jiao Tong University](https:
 
 # 🔥 News
 
+- *2026.11*: We released [RoboWild](https://robowild.xlang.ai/), a simulation benchmark for robot-use agents in everyday environments.
 - *2026.09*: 🎉 [FineVLA](https://finevla.xlang.ai/) is accepted at [NeurIPS 2026](https://neurips.cc/Downloads/2026)!
 - *2026.05*: [Qwen-VLA](https://arxiv.org/abs/2605.30280) and [FineVLA](https://finevla.xlang.ai/) are now on arXiv, exploring generalist robot policies and fine-grained instruction following.
 - *2025.08*: 🎉 [When Long Helps Short](https://aclanthology.org/2025.emnlp-main.522/) is accepted at **EMNLP 2025** (Main Conference).
