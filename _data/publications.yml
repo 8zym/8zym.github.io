@@ -1,5 +1,23 @@
 # Checked against author/project pages and primary publication records on 2026-10-18.
 # Preserve published author order. Entries appear in the order below.
+- id: robowild
+  title: "RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?"
+  year: 2026
+  venue: "Technical report · 2026"
+  topic: "Robot-use agents"
+  paper_url: "https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf"
+  authors: [Yimo Cai, Delin Chen, Junhao Chen, Kaiqian Cui, Zicheng Gong, Zhewei Kang, Yitao Liu, Jiamin Song, Haoyuan Wu, Weiming Wu, Yingming Zheng, Zilong Zhou, Yitong Li, Haikong Lu, Taiye Lu, Zhao Pu, Yuxiang Wan, Tao Yu]
+  equal_authors: [Yimo Cai, Delin Chen, Junhao Chen, Kaiqian Cui, Zicheng Gong, Zhewei Kang, Yitao Liu, Jiamin Song, Haoyuan Wu, Weiming Wu, Yingming Zheng, Zilong Zhou]
+  summary: "A simulation benchmark for robot-use agents, with 341 tasks across 38 furnished scenes and four robot embodiments. Co-contributors (*) are listed alphabetically by surname."
+  links:
+    - {label: Paper, url: "https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf"}
+    - {label: Project, url: "https://robowild.xlang.ai/"}
+    - {label: Code, url: "https://github.com/xlang-ai/RoboWild"}
+    - {label: Dataset, url: "https://huggingface.co/datasets/xlangai/RoboWild"}
+  sources:
+    - "https://xlang.ai/publications"
+    - "https://robowild.xlang.ai/"
+
 - id: finevla
   title: "FineVLA: Fine-Grained Instruction Alignment for Steerable Vision-Language-Action Policies"
   year: 2026
